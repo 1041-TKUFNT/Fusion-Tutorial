@@ -1,0 +1,11 @@
+name,expression,unit,description
+plateWidth,80,mm,支架總寬度
+plateDepth,40,mm,底板深度
+wallHeight,50,mm,立板高度
+thickness,4,mm,板厚
+insideRadius,4,mm,內側轉角半徑
+baseHoleDia,4.5,mm,M4 底板通孔
+shaftHoleDia,22,mm,馬達軸孔
+motorHoleDia,3.4,mm,M3 馬達安裝孔
+motorHoleSpacing,31,mm,馬達孔中心距
+edgeOffset,8,mm,底板孔中心離邊距離
